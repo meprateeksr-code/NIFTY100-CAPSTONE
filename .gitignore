@@ -1,0 +1,86 @@
+# =====================================
+# PYTHON
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# =====================================
+# DISTRIBUTION / BUILD
+# =====================================
+build/
+dist/
+*.egg-info/
+
+# =====================================
+# TESTS / CACHE
+# =====================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =====================================
+# JUPYTER NOTEBOOKS
+# =====================================
+.ipynb_checkpoints/
+
+# =====================================
+# ENV FILES
+# =====================================
+.env
+.env.local
+.env.*.local
+
+# =====================================
+# DATABASE FILES (IMPORTANT FOR YOUR PROJECT)
+# =====================================
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep schema but ignore runtime DB
+!db/schema.sql
+
+# =====================================
+# OUTPUT FILES (ETL GENERATED)
+# =====================================
+output/
+data/processed/
+data/raw/
+
+# Keep folder structure but ignore files
+!output/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# =====================================
+# LOG FILES
+# =====================================
+*.log
+
+# =====================================
+# IDE / EDITORS
+# =====================================
+.vscode/
+.idea/
+
+# =====================================
+# OS FILES (WINDOWS / MAC)
+# =====================================
+.DS_Store
+Thumbs.db
+
+# =====================================
+# MISC
+# =====================================
+*.tmp
+*.bak
+*.swp
